@@ -1,0 +1,33 @@
+ Act as an expert AI Educator and Developer. I need you to generate a JSON dataset of 50 AI related quiz questions for a Quiz management application. 
+
+**1. Output Format:**
+Return ONLY a raw JSON array. Do not wrap it in markdown code blocks (```json). Do not add conversational text before or after.
+
+**2. JSON Structure Object:**
+Each object in the array must follow this exact schema:
+{
+  "id": (integer, sequential starting from 11),
+  "question_type": (string, either "text_mcq", "image_identify_logo", or "image_identify_person"),
+  "category": (string, choose from: "Latest Developments", "AI Safety", "Robotics", "Quantum Computing", "Generative AI"),
+  "difficulty": (string, "easy", "medium", or "hard"),
+  "question_text": (string),
+  "imageUrl": (string, OPTIONAL: Only required if type is not "text_mcq". Use reliable, public Wikimedia Commons URLs ending in .jpg, .png, or .svg),
+  "options": (array of 4 strings),
+  "correct_answer": (string, MUST be an exact match to one of the options)
+}
+
+**3. Content Requirements:**
+- **Quantity:** Generate exactly 50 questions.
+- **Topics:** Balance the questions across these categories:
+   - Latest AI Developments (GPT-4, Gemini, Sora, Llama 3)
+   - AI Safety (Alignment, Bias, Hallucinations, Regulation)
+   - Robotics (Humanoids, Boston Dynamics, Sensors)
+   - Quantum Computing (Qubits, Superposition, Entanglement)
+- **Image Questions:** Include at least 10 questions that require an image (identifying logos of AI companies or famous AI scientists).
+- **Distractors:** Ensure the wrong options are plausible but clearly incorrect.
+
+**4. Quality Control:**
+- Ensure valid JSON syntax (close all brackets and braces).
+- Ensure the `correct_answer` is strictly present in the `options` array.
+
+

@@ -1,0 +1,452 @@
+[
+{
+"id": 11,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Which OpenAI model introduced native multimodal reasoning with text, images, and audio?",
+"options": ["GPT-3", "GPT-4o", "DALL·E 2", "Whisper"],
+"correct_answer": "GPT-4o"
+},
+{
+"id": 12,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Google's Gemini models are primarily designed to excel at which capability?",
+"options": ["Single-task NLP only", "Multimodal reasoning", "Quantum simulation", "Robotic locomotion"],
+"correct_answer": "Multimodal reasoning"
+},
+{
+"id": 13,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Sora, developed by OpenAI, is best described as a model that:",
+"options": ["Generates music from prompts", "Creates long-form videos from text prompts", "Optimizes robot control policies", "Performs symbolic reasoning only"],
+"correct_answer": "Creates long-form videos from text prompts"
+},
+{
+"id": 14,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Meta’s LLaMA models are notable primarily because they are:",
+"options": ["Closed-source enterprise models", "Designed only for mobile devices", "Open-weight large language models", "Focused exclusively on image generation"],
+"correct_answer": "Open-weight large language models"
+},
+{
+"id": 15,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "hard",
+"question_text": "Which technique is commonly used to improve reasoning performance in modern LLMs without changing model weights?",
+"options": ["Fine-tuning from scratch", "Chain-of-thought prompting", "Reducing parameter count", "Quantization only"],
+"correct_answer": "Chain-of-thought prompting"
+},
+{
+"id": 16,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "Which generative AI task focuses on predicting the next token in a sequence?",
+"options": ["Reinforcement learning", "Autoregressive language modeling", "Clustering", "Dimensionality reduction"],
+"correct_answer": "Autoregressive language modeling"
+},
+{
+"id": 17,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "DALL·E and Stable Diffusion are best categorized as:",
+"options": ["Speech recognition systems", "Image generation models", "Database engines", "Search algorithms"],
+"correct_answer": "Image generation models"
+},
+{
+"id": 18,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "medium",
+"question_text": "Diffusion models generate images primarily by:",
+"options": ["Directly drawing pixels", "Removing noise step by step", "Using symbolic rules", "Copying training images"],
+"correct_answer": "Removing noise step by step"
+},
+{
+"id": 19,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "medium",
+"question_text": "What is a major advantage of transformer architectures in generative AI?",
+"options": ["Sequential processing only", "Parallel attention over tokens", "No need for training data", "Rule-based inference"],
+"correct_answer": "Parallel attention over tokens"
+},
+{
+"id": 20,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "hard",
+"question_text": "Which scaling law observation has driven recent LLM development?",
+"options": ["Smaller models always outperform larger ones", "Performance improves with more data and parameters", "Training time decreases with scale", "Accuracy is independent of compute"],
+"correct_answer": "Performance improves with more data and parameters"
+},
+{
+"id": 21,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "easy",
+"question_text": "In AI safety, alignment refers to:",
+"options": ["Matching hardware speeds", "Ensuring AI goals match human values", "Optimizing GPU utilization", "Reducing model size"],
+"correct_answer": "Ensuring AI goals match human values"
+},
+{
+"id": 22,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "easy",
+"question_text": "AI hallucinations occur when a model:",
+"options": ["Stops responding", "Consumes too much power", "Generates incorrect or fabricated information", "Leaks training data by default"],
+"correct_answer": "Generates incorrect or fabricated information"
+},
+{
+"id": 23,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "Which method is commonly used to reduce harmful outputs in LLMs?",
+"options": ["Random initialization", "Reinforcement Learning from Human Feedback", "Increasing batch size", "Model pruning"],
+"correct_answer": "Reinforcement Learning from Human Feedback"
+},
+{
+"id": 24,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "Bias in AI systems most often originates from:",
+"options": ["Hardware defects", "Biased or incomplete training data", "High inference speed", "Model compression"],
+"correct_answer": "Biased or incomplete training data"
+},
+{
+"id": 25,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "hard",
+"question_text": "Which global regulation focuses specifically on AI risk classification and governance?",
+"options": ["GDPR", "EU AI Act", "HIPAA", "DMCA"],
+"correct_answer": "EU AI Act"
+},
+{
+"id": 26,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "easy",
+"question_text": "Boston Dynamics is best known for developing:",
+"options": ["Search engines", "Humanoid and quadruped robots", "Quantum processors", "Language models"],
+"correct_answer": "Humanoid and quadruped robots"
+},
+{
+"id": 27,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "easy",
+"question_text": "Which robot from Boston Dynamics is designed primarily for warehouse and logistics tasks?",
+"options": ["Atlas", "Spot", "Stretch", "Pepper"],
+"correct_answer": "Stretch"
+},
+{
+"id": 28,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "medium",
+"question_text": "Lidar sensors in robotics are mainly used for:",
+"options": ["Audio processing", "Depth and distance measurement", "Battery charging", "Temperature regulation"],
+"correct_answer": "Depth and distance measurement"
+},
+{
+"id": 29,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "medium",
+"question_text": "Humanoid robots are challenging to build mainly because of:",
+"options": ["High software costs only", "Complex balance and locomotion control", "Lack of sensors", "Limited networking"],
+"correct_answer": "Complex balance and locomotion control"
+},
+{
+"id": 30,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "hard",
+"question_text": "Sim-to-real transfer in robotics refers to:",
+"options": ["Deploying robots only in simulation", "Transferring learned policies from simulation to real robots", "Replacing hardware with software", "Remote robot operation"],
+"correct_answer": "Transferring learned policies from simulation to real robots"
+},
+{
+"id": 31,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "easy",
+"question_text": "The basic unit of information in quantum computing is called a:",
+"options": ["Bit", "Register", "Qubit", "Gate"],
+"correct_answer": "Qubit"
+},
+{
+"id": 32,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "easy",
+"question_text": "Quantum superposition allows a qubit to:",
+"options": ["Be copied perfectly", "Exist in multiple states simultaneously", "Store infinite data", "Avoid measurement"],
+"correct_answer": "Exist in multiple states simultaneously"
+},
+{
+"id": 33,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "medium",
+"question_text": "Quantum entanglement means that qubits are:",
+"options": ["Physically connected", "Statistically independent", "Correlated regardless of distance", "Classically synchronized"],
+"correct_answer": "Correlated regardless of distance"
+},
+{
+"id": 34,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "medium",
+"question_text": "Which company is a major developer of superconducting quantum processors?",
+"options": ["IBM", "NVIDIA", "Meta", "OpenAI"],
+"correct_answer": "IBM"
+},
+{
+"id": 35,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "hard",
+"question_text": "Quantum error correction is necessary primarily because:",
+"options": ["Qubits are expensive", "Quantum states are fragile and noisy", "Algorithms are slow", "Classical computers interfere"],
+"correct_answer": "Quantum states are fragile and noisy"
+},
+{
+"id": 36,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Which trend has significantly increased AI model deployment on personal devices?",
+"options": ["Model distillation and on-device inference", "Larger data centers only", "Manual rule systems", "Reduced datasets"],
+"correct_answer": "Model distillation and on-device inference"
+},
+{
+"id": 37,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "hard",
+"question_text": "Agentic AI systems are best described as models that:",
+"options": ["Only answer single prompts", "Can plan and take actions toward goals", "Operate without data", "Replace all software"],
+"correct_answer": "Can plan and take actions toward goals"
+},
+{
+"id": 38,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "Which modality combination is considered multimodal AI?",
+"options": ["Text only", "Images only", "Text and images together", "Numbers only"],
+"correct_answer": "Text and images together"
+},
+{
+"id": 39,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "medium",
+"question_text": "Text-to-video generation models primarily learn from:",
+"options": ["Labeled video-text pairs", "Audio-only datasets", "Tabular data", "Rule-based scripts"],
+"correct_answer": "Labeled video-text pairs"
+},
+{
+"id": 40,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "hard",
+"question_text": "Which AI safety concern focuses on long-term risks from highly capable systems?",
+"options": ["Data leakage", "Existential risk", "Latency optimization", "Model compression"],
+"correct_answer": "Existential risk"
+},
+{
+"id": 41,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "easy",
+"question_text": "Which component allows a robot to perceive its environment?",
+"options": ["Actuators", "Sensors", "Power supply", "Chassis"],
+"correct_answer": "Sensors"
+},
+{
+"id": 42,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "hard",
+"question_text": "Reinforcement learning in robotics is mainly used to:",
+"options": ["Label datasets", "Learn control policies through trial and error", "Improve battery chemistry", "Design hardware layouts"],
+"correct_answer": "Learn control policies through trial and error"
+},
+{
+"id": 43,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "easy",
+"question_text": "Which quantum property enables speedups over classical algorithms?",
+"options": ["Determinism", "Superposition and interference", "Thermal noise", "Binary encoding"],
+"correct_answer": "Superposition and interference"
+},
+{
+"id": 44,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "medium",
+"question_text": "Shor’s algorithm is famous for efficiently solving which problem?",
+"options": ["Sorting numbers", "Prime factorization", "Image recognition", "Database search"],
+"correct_answer": "Prime factorization"
+},
+{
+"id": 45,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Which capability allows modern LLMs to answer questions about images?",
+"options": ["Text embedding only", "Multimodal vision-language models", "Rule-based parsing", "Optical hardware"],
+"correct_answer": "Multimodal vision-language models"
+},
+{
+"id": 46,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "hard",
+"question_text": "What is a primary risk of training generative models on web-scale data?",
+"options": ["Overfitting only", "Increased hallucinations and bias", "Lower compute usage", "Reduced creativity"],
+"correct_answer": "Increased hallucinations and bias"
+},
+{
+"id": 47,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "Red-teaming in AI development refers to:",
+"options": ["Marketing new models", "Stress-testing models for failures and misuse", "Speed benchmarking", "Hardware optimization"],
+"correct_answer": "Stress-testing models for failures and misuse"
+},
+{
+"id": 48,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "medium",
+"question_text": "Which field combines robotics with AI perception and decision-making?",
+"options": ["Mechatronics", "Autonomous systems", "Thermodynamics", "Embedded finance"],
+"correct_answer": "Autonomous systems"
+},
+{
+"id": 49,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "hard",
+"question_text": "Noisy Intermediate-Scale Quantum (NISQ) devices are characterized by:",
+"options": ["Millions of error-free qubits", "Limited qubits with significant noise", "Purely theoretical models", "Classical simulation only"],
+"correct_answer": "Limited qubits with significant noise"
+},
+{
+"id": 50,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "hard",
+"question_text": "Which development trend is driving enterprise adoption of AI copilots?",
+"options": ["Manual scripting", "Integration of LLMs into productivity software", "Reduced cloud usage", "Exclusive open-source licensing"],
+"correct_answer": "Integration of LLMs into productivity software"
+},
+{
+"id": 51,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "Which output type is NOT typically generated by generative AI?",
+"options": ["Text", "Images", "Videos", "Physical hardware"],
+"correct_answer": "Physical hardware"
+},
+{
+"id": 52,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "easy",
+"question_text": "Which concept focuses on making AI decisions understandable to humans?",
+"options": ["Explainability", "Compression", "Acceleration", "Pretraining"],
+"correct_answer": "Explainability"
+},
+{
+"id": 53,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "easy",
+"question_text": "Actuators in robots are responsible for:",
+"options": ["Sensing light", "Producing movement", "Storing data", "Wireless communication"],
+"correct_answer": "Producing movement"
+},
+{
+"id": 54,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "medium",
+"question_text": "Which company is also known for cloud-accessible quantum computers?",
+"options": ["IBM", "Netflix", "Tesla", "Spotify"],
+"correct_answer": "IBM"
+},
+{
+"id": 55,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Which approach allows LLMs to use external tools like calculators or search APIs?",
+"options": ["Static inference", "Tool-augmented generation", "Model pruning", "Weight freezing"],
+"correct_answer": "Tool-augmented generation"
+},
+{
+"id": 56,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "medium",
+"question_text": "What is prompt engineering primarily concerned with?",
+"options": ["Designing hardware", "Optimizing model architecture", "Crafting inputs to guide model outputs", "Reducing dataset size"],
+"correct_answer": "Crafting inputs to guide model outputs"
+},
+{
+"id": 57,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "hard",
+"question_text": "Which alignment challenge arises when models pursue proxy objectives?",
+"options": ["Reward hacking", "Data augmentation", "Tokenization", "Parallelization"],
+"correct_answer": "Reward hacking"
+},
+{
+"id": 58,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "hard",
+"question_text": "Which sensor fusion benefit is critical for autonomous robots?",
+"options": ["Higher noise levels", "Redundant perception from multiple sensors", "Reduced compute needs", "Manual calibration only"],
+"correct_answer": "Redundant perception from multiple sensors"
+},
+{
+"id": 59,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "easy",
+"question_text": "Which gate is analogous to a classical NOT gate in quantum computing?",
+"options": ["Hadamard gate", "Pauli-X gate", "CNOT gate", "Phase gate"],
+"correct_answer": "Pauli-X gate"
+},
+{
+"id": 60,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Which trend reflects AI systems assisting rather than fully replacing humans?",
+"options": ["Autonomous AGI", "Human-in-the-loop systems", "Manual processing", "Hardware-only AI"],
+"correct_answer": "Human-in-the-loop systems"
+}
+]

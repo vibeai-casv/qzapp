@@ -1,0 +1,462 @@
+[
+{
+"id": 11,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Which OpenAI model introduced strong multimodal capabilities, handling text and images together?",
+"options": ["GPT-4", "GPT-2", "BERT", "AlexNet"],
+"correct_answer": "GPT-4"
+},
+{
+"id": 12,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Gemini is a family of AI models developed by which company?",
+"options": ["Google", "Microsoft", "Meta", "IBM"],
+"correct_answer": "Google"
+},
+{
+"id": 13,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "Which type of AI model is primarily responsible for generating human-like text?",
+"options": ["Large Language Model", "Decision Tree", "K-Means Clustering", "Rule-Based System"],
+"correct_answer": "Large Language Model"
+},
+{
+"id": 14,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "easy",
+"question_text": "In AI systems, what does the term 'bias' refer to?",
+"options": ["Systematic unfair outcomes", "High processing speed", "Encrypted data storage", "Model compression"],
+"correct_answer": "Systematic unfair outcomes"
+},
+{
+"id": 15,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "easy",
+"question_text": "Which sensor allows a robot to detect distance using reflected light?",
+"options": ["LiDAR", "Gyroscope", "Accelerometer", "Thermometer"],
+"correct_answer": "LiDAR"
+},
+{
+"id": 16,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "easy",
+"question_text": "What is the basic unit of information in a quantum computer?",
+"options": ["Qubit", "Bit", "Register", "Gate"],
+"correct_answer": "Qubit"
+},
+{
+"id": 17,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "AI hallucinations are best described as:",
+"options": ["Confident but incorrect outputs", "Hardware failures", "Intentional deception", "Encrypted responses"],
+"correct_answer": "Confident but incorrect outputs"
+},
+{
+"id": 18,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Llama 3 is an open-weight model family released by which organization?",
+"options": ["Meta", "OpenAI", "Google", "Anthropic"],
+"correct_answer": "Meta"
+},
+{
+"id": 19,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "medium",
+"question_text": "Quantum superposition allows a qubit to:",
+"options": ["Be in multiple states simultaneously", "Store unlimited data", "Avoid decoherence permanently", "Operate without energy"],
+"correct_answer": "Be in multiple states simultaneously"
+},
+{
+"id": 20,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "medium",
+"question_text": "Humanoid robots are designed primarily to:",
+"options": ["Operate in human environments", "Replace all industrial machines", "Perform only medical surgery", "Function exclusively underwater"],
+"correct_answer": "Operate in human environments"
+},
+{
+"id": 21,
+"question_type": "image_identify_logo",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Identify the AI organization represented by this logo.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg](https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg)",
+"options": ["OpenAI", "DeepMind", "IBM", "Meta"],
+"correct_answer": "OpenAI"
+},
+{
+"id": 22,
+"question_type": "image_identify_logo",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "This logo belongs to which AI research organization?",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/5/5f/Google_DeepMind_logo.svg](https://upload.wikimedia.org/wikipedia/commons/5/5f/Google_DeepMind_logo.svg)",
+"options": ["DeepMind", "OpenAI", "NVIDIA", "Intel"],
+"correct_answer": "DeepMind"
+},
+{
+"id": 23,
+"question_type": "image_identify_logo",
+"category": "Robotics",
+"difficulty": "easy",
+"question_text": "Identify the robotics company known for Atlas and Spot robots.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/2/2e/Boston_Dynamics_logo.svg](https://upload.wikimedia.org/wikipedia/commons/2/2e/Boston_Dynamics_logo.svg)",
+"options": ["Boston Dynamics", "iRobot", "Tesla", "ABB"],
+"correct_answer": "Boston Dynamics"
+},
+{
+"id": 24,
+"question_type": "image_identify_person",
+"category": "AI Safety",
+"difficulty": "easy",
+"question_text": "Identify this pioneer often called the father of modern computer science.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg)",
+"options": ["Alan Turing", "John McCarthy", "Marvin Minsky", "Claude Shannon"],
+"correct_answer": "Alan Turing"
+},
+{
+"id": 25,
+"question_type": "image_identify_person",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "Identify the AI researcher known as one of the 'Godfathers of Deep Learning'.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/6/6a/Geoffrey_Hinton_2017.jpg](https://upload.wikimedia.org/wikipedia/commons/6/6a/Geoffrey_Hinton_2017.jpg)",
+"options": ["Geoffrey Hinton", "Yann LeCun", "Andrew Ng", "Fei-Fei Li"],
+"correct_answer": "Geoffrey Hinton"
+},
+{
+"id": 26,
+"question_type": "image_identify_person",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "This scientist is known for pioneering convolutional neural networks (CNNs).",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/2/22/Yann_LeCun_-](https://upload.wikimedia.org/wikipedia/commons/2/22/Yann_LeCun_-)*2018*%28cropped%29.jpg",
+"options": ["Yann LeCun", "Geoffrey Hinton", "Demis Hassabis", "Ian Goodfellow"],
+"correct_answer": "Yann LeCun"
+},
+{
+"id": 27,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "AI alignment focuses on ensuring that AI systems:",
+"options": ["Act according to human values", "Run faster algorithms", "Use less electricity", "Replace human decision-making"],
+"correct_answer": "Act according to human values"
+},
+{
+"id": 28,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "hard",
+"question_text": "Quantum entanglement means that qubits:",
+"options": ["Share correlated states regardless of distance", "Always collapse instantly", "Lose information when separated", "Operate only at absolute zero"],
+"correct_answer": "Share correlated states regardless of distance"
+},
+{
+"id": 29,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Sora, announced by OpenAI, is primarily designed for:",
+"options": ["Text-to-video generation", "Speech recognition", "Database management", "Robotic control"],
+"correct_answer": "Text-to-video generation"
+},
+{
+"id": 30,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "medium",
+"question_text": "Which component allows a robot to convert electrical energy into movement?",
+"options": ["Actuator", "Sensor", "Controller", "Battery"],
+"correct_answer": "Actuator"
+},
+{
+"id": 31,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "medium",
+"question_text": "GANs consist of two neural networks called:",
+"options": ["Generator and Discriminator", "Encoder and Decoder", "Actor and Critic", "Planner and Executor"],
+"correct_answer": "Generator and Discriminator"
+},
+{
+"id": 32,
+"question_type": "image_identify_logo",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Identify this company, a major player in AI hardware and GPUs.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/2/21/Nvidia_logo.svg](https://upload.wikimedia.org/wikipedia/commons/2/21/Nvidia_logo.svg)",
+"options": ["NVIDIA", "AMD", "Intel", "Qualcomm"],
+"correct_answer": "NVIDIA"
+},
+{
+"id": 33,
+"question_type": "image_identify_logo",
+"category": "Quantum Computing",
+"difficulty": "easy",
+"question_text": "This logo represents a company known for quantum computing research and Qiskit.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg](https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg)",
+"options": ["IBM", "Google", "Microsoft", "Oracle"],
+"correct_answer": "IBM"
+},
+{
+"id": 34,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "hard",
+"question_text": "Which regulation is most closely associated with AI governance in the European Union?",
+"options": ["EU AI Act", "Digital Millennium Act", "Patriot Act", "IT Act 2000"],
+"correct_answer": "EU AI Act"
+},
+{
+"id": 35,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "medium",
+"question_text": "Quantum gates are best compared to:",
+"options": ["Logical operations on qubits", "Memory storage units", "Cooling mechanisms", "Power supplies"],
+"correct_answer": "Logical operations on qubits"
+},
+{
+"id": 36,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "hard",
+"question_text": "SLAM in robotics stands for:",
+"options": ["Simultaneous Localization and Mapping", "Sequential Learning and Motion", "System Logic and Mechanics", "Sensor Layer Access Module"],
+"correct_answer": "Simultaneous Localization and Mapping"
+},
+{
+"id": 37,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "hard",
+"question_text": "Which technique helps reduce overfitting in deep neural networks?",
+"options": ["Dropout", "Overclocking", "Data deletion", "Quantization only"],
+"correct_answer": "Dropout"
+},
+{
+"id": 38,
+"question_type": "image_identify_person",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Identify the CEO of DeepMind shown here.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/1/19/Demis_Hassabis_2018.jpg](https://upload.wikimedia.org/wikipedia/commons/1/19/Demis_Hassabis_2018.jpg)",
+"options": ["Demis Hassabis", "Sam Altman", "Sundar Pichai", "Satya Nadella"],
+"correct_answer": "Demis Hassabis"
+},
+{
+"id": 39,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "Explainability in AI refers to:",
+"options": ["Understanding how a model makes decisions", "Speeding up training", "Encrypting outputs", "Reducing dataset size"],
+"correct_answer": "Understanding how a model makes decisions"
+},
+{
+"id": 40,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "hard",
+"question_text": "Which capability allows LLMs to use external tools and APIs during reasoning?",
+"options": ["Tool calling", "Tokenization", "Embedding", "Pruning"],
+"correct_answer": "Tool calling"
+},
+{
+"id": 41,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "medium",
+"question_text": "Which field combines AI with mechanical engineering to build autonomous machines?",
+"options": ["Robotics", "Cybersecurity", "Bioinformatics", "Cloud Computing"],
+"correct_answer": "Robotics"
+},
+{
+"id": 42,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "hard",
+"question_text": "Decoherence in quantum computing refers to:",
+"options": ["Loss of quantum state due to environment", "Increase in qubit count", "Error-free computation", "Parallel classical processing"],
+"correct_answer": "Loss of quantum state due to environment"
+},
+{
+"id": 43,
+"question_type": "image_identify_logo",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Identify this company widely known for social media and open-source AI models.",
+"imageUrl": "[https://upload.wikimedia.org/wikipedia/commons/0/05/Meta_Platforms_Inc._logo.svg](https://upload.wikimedia.org/wikipedia/commons/0/05/Meta_Platforms_Inc._logo.svg)",
+"options": ["Meta", "Google", "Amazon", "Apple"],
+"correct_answer": "Meta"
+},
+{
+"id": 44,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "medium",
+"question_text": "Which model architecture introduced the transformer concept?",
+"options": ["Attention Is All You Need", "ResNet", "VGGNet", "LeNet"],
+"correct_answer": "Attention Is All You Need"
+},
+{
+"id": 45,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "hard",
+"question_text": "Red teaming in AI primarily aims to:",
+"options": ["Identify vulnerabilities and misuse risks", "Optimize model size", "Reduce training cost", "Improve UI design"],
+"correct_answer": "Identify vulnerabilities and misuse risks"
+},
+{
+"id": 46,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "easy",
+"question_text": "Which robot form is designed to resemble the human body?",
+"options": ["Humanoid", "Industrial arm", "Drone", "Rover"],
+"correct_answer": "Humanoid"
+},
+{
+"id": 47,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "easy",
+"question_text": "Which company claimed quantum supremacy in 2019?",
+"options": ["Google", "IBM", "Microsoft", "Intel"],
+"correct_answer": "Google"
+},
+{
+"id": 48,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "medium",
+"question_text": "Multimodal AI systems are capable of:",
+"options": ["Processing multiple data types", "Using only text data", "Running without data", "Eliminating training needs"],
+"correct_answer": "Processing multiple data types"
+},
+{
+"id": 49,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "easy",
+"question_text": "Which application uses generative AI to create images from text prompts?",
+"options": ["DALL·E", "Excel", "Photoshop CS2", "Blender"],
+"correct_answer": "DALL·E"
+},
+{
+"id": 50,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "Which practice helps ensure responsible AI deployment?",
+"options": ["Human-in-the-loop", "Fully autonomous release", "Ignoring edge cases", "Removing feedback"],
+"correct_answer": "Human-in-the-loop"
+},
+{
+"id": 51,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "medium",
+"question_text": "End effectors in robots are:",
+"options": ["Devices at the end of robotic arms", "Power supplies", "Control algorithms", "Navigation maps"],
+"correct_answer": "Devices at the end of robotic arms"
+},
+{
+"id": 52,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "medium",
+"question_text": "Which phenomenon enables quantum speedup over classical computers?",
+"options": ["Superposition and entanglement", "Overclocking", "Parallel CPUs", "Virtualization"],
+"correct_answer": "Superposition and entanglement"
+},
+{
+"id": 53,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "hard",
+"question_text": "Which approach allows fine-tuning LLMs using human preferences?",
+"options": ["Reinforcement Learning from Human Feedback", "Unsupervised clustering", "Data sharding", "Gradient freezing"],
+"correct_answer": "Reinforcement Learning from Human Feedback"
+},
+{
+"id": 54,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "medium",
+"question_text": "Text embeddings are primarily used for:",
+"options": ["Semantic similarity and search", "Image compression", "Audio synthesis", "Hardware acceleration"],
+"correct_answer": "Semantic similarity and search"
+},
+{
+"id": 55,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "easy",
+"question_text": "Which term describes AI systems that operate without human oversight?",
+"options": ["Fully autonomous systems", "Assistive systems", "Decision support tools", "Expert systems"],
+"correct_answer": "Fully autonomous systems"
+},
+{
+"id": 56,
+"question_type": "text_mcq",
+"category": "Robotics",
+"difficulty": "hard",
+"question_text": "Which algorithm is commonly used for robot path planning?",
+"options": ["A* algorithm", "Bubble sort", "Apriori", "PageRank"],
+"correct_answer": "A* algorithm"
+},
+{
+"id": 57,
+"question_type": "text_mcq",
+"category": "Quantum Computing",
+"difficulty": "hard",
+"question_text": "Shor’s algorithm is mainly used for:",
+"options": ["Integer factorization", "Image recognition", "Database indexing", "Speech synthesis"],
+"correct_answer": "Integer factorization"
+},
+{
+"id": 58,
+"question_type": "text_mcq",
+"category": "Latest Developments",
+"difficulty": "easy",
+"question_text": "Which AI capability allows models to understand and generate natural language?",
+"options": ["Natural Language Processing", "Computer Vision", "Reinforcement Learning", "Robotic Manipulation"],
+"correct_answer": "Natural Language Processing"
+},
+{
+"id": 59,
+"question_type": "text_mcq",
+"category": "Generative AI",
+"difficulty": "hard",
+"question_text": "Which risk is most associated with powerful generative models?",
+"options": ["Misinformation at scale", "Faster internet", "Reduced storage needs", "Hardware miniaturization"],
+"correct_answer": "Misinformation at scale"
+},
+{
+"id": 60,
+"question_type": "text_mcq",
+"category": "AI Safety",
+"difficulty": "medium",
+"question_text": "Which principle ensures AI decisions do not unfairly disadvantage groups?",
+"options": ["Fairness", "Scalability", "Latency", "Throughput"],
+"correct_answer": "Fairness"
+}
+]

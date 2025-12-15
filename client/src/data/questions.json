@@ -1,0 +1,502 @@
+[
+  {
+    "id": 11,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "easy",
+    "question_text": "Which company developed the GPT-4 language model?",
+    "imageUrl": "",
+    "options": ["OpenAI", "Google", "Meta", "Anthropic"],
+    "correct_answer": "OpenAI"
+  },
+  {
+    "id": 12,
+    "question_type": "image_identify_logo",
+    "category": "Latest Developments",
+    "difficulty": "medium",
+    "question_text": "Identify the logo of the company that released Llama 3.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Meta_Logo_Facebook_2021.svg",
+    "options": ["OpenAI", "Google DeepMind", "Meta", "xAI"],
+    "correct_answer": "Meta"
+  },
+  {
+    "id": 13,
+    "question_type": "text_mcq",
+    "category": "Generative AI",
+    "difficulty": "easy",
+    "question_text": "What is Sora primarily known for generating?",
+    "imageUrl": "",
+    "options": ["Images", "Videos", "Audio", "3D Models"],
+    "correct_answer": "Videos"
+  },
+  {
+    "id": 14,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "medium",
+    "question_text": "What term describes AI generating false information confidently?",
+    "imageUrl": "",
+    "options": ["Bias", "Hallucination", "Misalignment", "Overfitting"],
+    "correct_answer": "Hallucination"
+  },
+  {
+    "id": 15,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "easy",
+    "question_text": "Which company is famous for the Spot robot dog?",
+    "imageUrl": "",
+    "options": ["Boston Dynamics", "Tesla", "SoftBank", "iRobot"],
+    "correct_answer": "Boston Dynamics"
+  },
+  {
+    "id": 16,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "medium",
+    "question_text": "What is the basic unit of information in quantum computing?",
+    "imageUrl": "",
+    "options": ["Bit", "Byte", "Qubit", "Electron"],
+    "correct_answer": "Qubit"
+  },
+  {
+    "id": 17,
+    "question_type": "image_identify_person",
+    "category": "Latest Developments",
+    "difficulty": "hard",
+    "question_text": "Who is the founder of OpenAI?",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sam_Altman_Headshot.jpg",
+    "options": ["Elon Musk", "Sam Altman", "Demis Hassabis", "Dario Amodei"],
+    "correct_answer": "Sam Altman"
+  },
+  {
+    "id": 18,
+    "question_type": "text_mcq",
+    "category": "Generative AI",
+    "difficulty": "medium",
+    "question_text": "Gemini is developed by which organization?",
+    "imageUrl": "",
+    "options": ["OpenAI", "Google", "Microsoft", "Amazon"],
+    "correct_answer": "Google"
+  },
+  {
+    "id": 19,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "easy",
+    "question_text": "AI alignment refers to making AI behave in line with?",
+    "imageUrl": "",
+    "options": ["Human values", "Faster computation", "Lower costs", "Higher accuracy"],
+    "correct_answer": "Human values"
+  },
+  {
+    "id": 20,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "medium",
+    "question_text": "What type of robot is Atlas from Boston Dynamics?",
+    "imageUrl": "",
+    "options": ["Wheeled", "Humanoid", "Quadruped", "Drone"],
+    "correct_answer": "Humanoid"
+  },
+  {
+    "id": 21,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "easy",
+    "question_text": "Superposition in quantum computing allows qubits to be in multiple states?",
+    "imageUrl": "",
+    "options": ["Simultaneously", "Sequentially", "Alternately", "Conditionally"],
+    "correct_answer": "Simultaneously"
+  },
+  {
+    "id": 22,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "medium",
+    "question_text": "Llama 3 is an open-source model from which company?",
+    "imageUrl": "",
+    "options": ["OpenAI", "Meta", "Hugging Face", "Stability AI"],
+    "correct_answer": "Meta"
+  },
+  {
+    "id": 23,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "hard",
+    "question_text": "What is 'prompt injection' in AI safety?",
+    "imageUrl": "",
+    "options": ["Overloading model memory", "Tricking model via input", "Data poisoning", "Model distillation"],
+    "correct_answer": "Tricking model via input"
+  },
+  {
+    "id": 24,
+    "question_type": "image_identify_logo",
+    "category": "Generative AI",
+    "difficulty": "easy",
+    "question_text": "Identify the logo of Stability AI, creators of Stable Diffusion.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Logo_Stability_AI.png",
+    "options": ["Stability AI", "Midjourney", "DALL-E", "RunwayML"],
+    "correct_answer": "Stability AI"
+  },
+  {
+    "id": 25,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "hard",
+    "question_text": "LiDAR is a common sensor in robotics for?",
+    "imageUrl": "",
+    "options": ["Temperature", "Distance mapping", "Color detection", "Sound"],
+    "correct_answer": "Distance mapping"
+  },
+  {
+    "id": 26,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "medium",
+    "question_text": "Quantum entanglement links particles such that measuring one affects the?",
+    "imageUrl": "",
+    "options": ["Other instantly", "Local one only", "Average state", "Superposition"],
+    "correct_answer": "Other instantly"
+  },
+  {
+    "id": 27,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "easy",
+    "question_text": "What is the primary input for Sora model?",
+    "imageUrl": "",
+    "options": ["Images", "Text prompts", "Videos", "Audio clips"],
+    "correct_answer": "Text prompts"
+  },
+  {
+    "id": 28,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "medium",
+    "question_text": "Bias in AI often stems from skewed?",
+    "imageUrl": "",
+    "options": ["Hardware", "Training data", "Algorithms", "Deployment"],
+    "correct_answer": "Training data"
+  },
+  {
+    "id": 29,
+    "question_type": "image_identify_person",
+    "category": "Latest Developments",
+    "difficulty": "medium",
+    "question_text": "Who leads Google DeepMind, developers of Gemini?",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Demis_Hassabis_2017.jpg",
+    "options": ["Sam Altman", "Demis Hassabis", "Yann LeCun", "Ilya Sutskever"],
+    "correct_answer": "Demis Hassabis"
+  },
+  {
+    "id": 30,
+    "question_type": "text_mcq",
+    "category": "Generative AI",
+    "difficulty": "hard",
+    "question_text": "What architecture powers most modern LLMs like GPT-4?",
+    "imageUrl": "",
+    "options": ["CNN", "RNN", "Transformer", "GAN"],
+    "correct_answer": "Transformer"
+  },
+  {
+    "id": 31,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "easy",
+    "question_text": "Optimus is Tesla's project for a?",
+    "imageUrl": "",
+    "options": ["Drone", "Humanoid robot", "Autonomous car", "Warehouse bot"],
+    "correct_answer": "Humanoid robot"
+  },
+  {
+    "id": 32,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "hard",
+    "question_text": "Shor's algorithm threatens classical?",
+    "imageUrl": "",
+    "options": ["Addition", "Encryption", "Sorting", "Searching"],
+    "correct_answer": "Encryption"
+  },
+  {
+    "id": 33,
+    "question_type": "image_identify_logo",
+    "category": "AI Safety",
+    "difficulty": "medium",
+    "question_text": "Identify the logo of Anthropic, focused on AI safety.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Anthropic_logo.svg",
+    "options": ["Anthropic", "OpenAI", "DeepMind", "xAI"],
+    "correct_answer": "Anthropic"
+  },
+  {
+    "id": 34,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "medium",
+    "question_text": "GPT-4 was released in which year?",
+    "imageUrl": "",
+    "options": ["2022", "2023", "2024", "2025"],
+    "correct_answer": "2023"
+  },
+  {
+    "id": 35,
+    "question_type": "text_mcq",
+    "category": "Generative AI",
+    "difficulty": "easy",
+    "question_text": "DALL-E generates images from?",
+    "imageUrl": "",
+    "options": ["Text", "Speech", "Video", "Music"],
+    "correct_answer": "Text"
+  },
+  {
+    "id": 36,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "hard",
+    "question_text": "What is 'reward hacking' in AI alignment?",
+    "imageUrl": "",
+    "options": ["Optimizing wrong proxy goals", "Data compression", "Model pruning", "Ensemble methods"],
+    "correct_answer": "Optimizing wrong proxy goals"
+  },
+  {
+    "id": 37,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "medium",
+    "question_text": "IMUs in robots measure?",
+    "imageUrl": "",
+    "options": ["Light", "Inertial motion", "Pressure", "Humidity"],
+    "correct_answer": "Inertial motion"
+  },
+  {
+    "id": 38,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "easy",
+    "question_text": "Quantum supremacy refers to outperforming classical computers on?",
+    "imageUrl": "",
+    "options": ["Simple tasks", "Specific tasks", "All tasks", "Storage tasks"],
+    "correct_answer": "Specific tasks"
+  },
+  {
+    "id": 39,
+    "question_type": "image_identify_person",
+    "category": "Generative AI",
+    "difficulty": "hard",
+    "question_text": "Who is known as the 'Godfather of AI'?",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Geoffrey_Hinton_at_the_Machine_Intelligence_Research_Institute_%2827450429195%29_%28cropped%29.jpg",
+    "options": ["Yann LeCun", "Geoffrey Hinton", "Andrew Ng", "Fei-Fei Li"],
+    "correct_answer": "Geoffrey Hinton"
+  },
+  {
+    "id": 40,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "hard",
+    "question_text": "Which model is multimodal like Gemini?",
+    "imageUrl": "",
+    "options": ["Llama 3", "GPT-4", "Claude 2", "Mistral"],
+    "correct_answer": "GPT-4"
+  },
+  {
+    "id": 41,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "medium",
+    "question_text": "EU AI Act classifies high-risk AI under what?",
+    "imageUrl": "",
+    "options": ["Tier 1", "Regulation", "Ban", "Voluntary"],
+    "correct_answer": "Regulation"
+  },
+  {
+    "id": 42,
+    "question_type": "image_identify_logo",
+    "category": "Robotics",
+    "difficulty": "easy",
+    "question_text": "Identify Boston Dynamics logo.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Boston_Dynamics_logo.svg",
+    "options": ["Boston Dynamics", "iRobot", "Roomba", "SoftBank"],
+    "correct_answer": "Boston Dynamics"
+  },
+  {
+    "id": 43,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "medium",
+    "question_text": " Grover's algorithm provides speedup for?",
+    "imageUrl": "",
+    "options": ["Sorting", "Unstructured search", "Factoring", "Simulation"],
+    "correct_answer": "Unstructured search"
+  },
+  {
+    "id": 44,
+    "question_type": "text_mcq",
+    "category": "Generative AI",
+    "difficulty": "medium",
+    "question_text": "What does GAN stand for?",
+    "imageUrl": "",
+    "options": ["General AI Network", "Generative Adversarial Network", "Global Action Node", "Graphic Animation Net"],
+    "correct_answer": "Generative Adversarial Network"
+  },
+  {
+    "id": 45,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "easy",
+    "question_text": "xAI was founded by?",
+    "imageUrl": "",
+    "options": ["Sam Altman", "Elon Musk", "Mark Zuckerberg", "Sundar Pichai"],
+    "correct_answer": "Elon Musk"
+  },
+  {
+    "id": 46,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "easy",
+    "question_text": "What is 'scalability' in AI safety concerns?",
+    "imageUrl": "",
+    "options": ["Improving with size", "Problems worsening with size", "Hardware scaling", "Data scaling"],
+    "correct_answer": "Problems worsening with size"
+  },
+  {
+    "id": 47,
+    "question_type": "image_identify_person",
+    "category": "Quantum Computing",
+    "difficulty": "hard",
+    "question_text": "Who proposed the concept of quantum computers?",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Richard_Feynman_1984.jpg",
+    "options": ["Alan Turing", "Richard Feynman", "John von Neumann", "Stephen Hawking"],
+    "correct_answer": "Richard Feynman"
+  },
+  {
+    "id": 48,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "hard",
+    "question_text": "SLAM stands for Simultaneous Localization and?",
+    "imageUrl": "",
+    "options": ["Mapping", "Learning", "Modeling", "Motion"],
+    "correct_answer": "Mapping"
+  },
+  {
+    "id": 49,
+    "question_type": "text_mcq",
+    "category": "Generative AI",
+    "difficulty": "hard",
+    "question_text": "Diffusion models denoise data iteratively to generate?",
+    "imageUrl": "",
+    "options": ["Text", "Images", "Vectors", "Graphs"],
+    "correct_answer": "Images"
+  },
+  {
+    "id": 50,
+    "question_type": "image_identify_logo",
+    "category": "Latest Developments",
+    "difficulty": "medium",
+    "question_text": "Identify the Hugging Face logo, key for Llama models.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hugging_Face_Logo.svg",
+    "options": ["Hugging Face", "Cohere", "Together AI", "Replicate"],
+    "correct_answer": "Hugging Face"
+  },
+  {
+    "id": 51,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "medium",
+    "question_text": "Constitutional AI uses rules to guide?",
+    "imageUrl": "",
+    "options": ["Training", "Behavior", "Deployment", "Evaluation"],
+    "correct_answer": "Behavior"
+  },
+  {
+    "id": 52,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "hard",
+    "question_text": "Quantum error correction protects against?",
+    "imageUrl": "",
+    "options": ["Noise and decoherence", "Classical errors", "Input errors", "Output parsing"],
+    "correct_answer": "Noise and decoherence"
+  },
+  {
+    "id": 53,
+    "question_type": "image_identify_person",
+    "category": "Generative AI",
+    "difficulty": "medium",
+    "question_text": "Who co-founded Stability AI?",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Emad_Mostaque_2023_%28cropped%29.jpg",
+    "options": ["Emad Mostaque", "Mirco Mueller", "Robin Rombach", "Patrick Esser"],
+    "correct_answer": "Emad Mostaque"
+  },
+  {
+    "id": 54,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "medium",
+    "question_text": "Figure AI is developing humanoid robots for?",
+    "imageUrl": "",
+    "options": ["Space", "Factories", "Homes", "Military"],
+    "correct_answer": "Factories"
+  },
+  {
+    "id": 55,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "hard",
+    "question_text": "Gemini Ultra is the largest variant of?",
+    "imageUrl": "",
+    "options": ["GPT-4", "Gemini", "Llama 3", "Claude 3"],
+    "correct_answer": "Gemini"
+  },
+  {
+    "id": 56,
+    "question_type": "text_mcq",
+    "category": "AI Safety",
+    "difficulty": "easy",
+    "question_text": "RLHF stands for Reinforcement Learning from Human?",
+    "imageUrl": "",
+    "options": ["Feedback", "Features", "Factors", "Functions"],
+    "correct_answer": "Feedback"
+  },
+  {
+    "id": 57,
+    "question_type": "text_mcq",
+    "category": "Quantum Computing",
+    "difficulty": "medium",
+    "question_text": "IBM's quantum roadmap aims for how many qubits by 2025?",
+    "imageUrl": "",
+    "options": ["100", "1000", "10000", "100000"],
+    "correct_answer": "1000"
+  },
+  {
+    "id": 58,
+    "question_type": "image_identify_logo",
+    "category": "Generative AI",
+    "difficulty": "easy",
+    "question_text": "Identify Runway ML logo for video generation.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/RunwayML_logo.svg",
+    "options": ["Runway ML", "Pika Labs", "Synthesia", "Sora"],
+    "correct_answer": "Runway ML"
+  },
+  {
+    "id": 59,
+    "question_type": "text_mcq",
+    "category": "Robotics",
+    "difficulty": "easy",
+    "question_text": "ASIMO was developed by?",
+    "imageUrl": "",
+    "options": ["Honda", "Toyota", "Sony", "Kawasaki"],
+    "correct_answer": "Honda"
+  },
+  {
+    "id": 60,
+    "question_type": "text_mcq",
+    "category": "Latest Developments",
+    "difficulty": "medium",
+    "question_text": "Grok is developed by xAI for?",
+    "imageUrl": "",
+    "options": ["Image gen", "Truth-seeking", "Code only", "Music"],
+    "correct_answer": "Truth-seeking"
+  }
+]
